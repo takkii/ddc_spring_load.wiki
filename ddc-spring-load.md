@@ -7,7 +7,9 @@ call dein#add('Shougo/ddc.vim')
 call dein#add('vim-denops/denops.vim')
 ```
 
-_※ 設定ファイルを読み込みます_
+#### インストールは完了しました。
+
+_※ 次は、設定ファイルを読み込みます_
 
 > cd $HOME
 
