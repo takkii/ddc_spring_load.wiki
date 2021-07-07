@@ -1,4 +1,4 @@
-# ddc.vim (v0.0.1)に対応
+### ddc.vim (v0.0.1)用、今後はその都度更新する予定。
 
 ### init.vim(neovim) / .vimrc(vim8)に追加
 
