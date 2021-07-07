@@ -1,3 +1,5 @@
+# ddc.vim (v0.0.1)に対応
+
 ### init.vim(neovim) / .vimrc(vim8)に追加
 
 _※ deinで管理していると仮定します_
