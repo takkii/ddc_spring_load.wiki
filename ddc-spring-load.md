@@ -1,6 +1,27 @@
+### init.vim(neovim) / .vimrc(vim8)に追加
+
+_※ deinで管理していると仮定します_
+
+```markdown
+call dein#add('Shougo/ddc.vim')
+call dein#add('vim-denops/denops.vim')
+```
+
+_※ 設定ファイルを読み込みます_
+
+> cd $HOME
+
+_※ ホームフォルダへクローン_
+
+> git clone https://github.com/takkii/ddc_spring_load.git
+
+_init.vim(neovim) / .vimrc(vim8)に追加_
+
 ```markdown
 " ddc setting load.
 if filereadable(expand('~/ddc_spring_load/autoload/around.vim'))
   source ~/ddc_spring_load/autoload/around.vim
 endif
 ```
+
+以上
