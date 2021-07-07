@@ -1,6 +1,6 @@
-### ddc.vim (v0.0.1)用、今後はその都度更新する予定。
+#### ddc.vim (v0.0.1)用
 
-### init.vim(neovim) / .vimrc(vim8)に追加
+##### init.vim(neovim)または.vimrc(vim8)に追加
 
 _※ deinで管理していると仮定します_
 
@@ -9,17 +9,17 @@ call dein#add('Shougo/ddc.vim')
 call dein#add('vim-denops/denops.vim')
 ```
 
-#### インストールは完了しました。
+#### これで本体と依存ライブラリは、インストール完了しました。
 
 _※ 次は、設定ファイルを読み込みます_
 
 > cd $HOME
 
-_※ ホームフォルダへクローン_
-
 > git clone https://github.com/takkii/ddc_spring_load.git
 
-_init.vim(neovim) / .vimrc(vim8)に追加_
+_init.vim(neovim) または .vimrc(vim8)に追加_
+
+> spring_load v0.0.1
 
 ```markdown
 " ddc setting load.
@@ -28,4 +28,13 @@ if filereadable(expand('~/ddc_spring_load/autoload/around.vim'))
 endif
 ```
 
-以上
+> spring_load v0.0.1.1
+
+```markdown
+" ddc setting load.
+if filereadable(expand('~/ddc_spring_load/autoload/spring_load.vim'))
+source ~/ddc_spring_load/autoload/spring_load.vim
+endif
+```
+
+現在の記録はこれまで。
