@@ -38,3 +38,13 @@ endif
 ```
 
 現在の記録はこれまで。
+
+### 環境 (2021/7/9, spring_load 現在の設定)
+
+Neovim + Neovim-dot-app
+
+Intel Mac (MacOS big sur)
+
+zinbeijett/mini_test_runner.rb
+
+![ddc.vim_moving](https://github.com/takkii/ddc_spring_load/blob/main/image/spring_load.gif)
