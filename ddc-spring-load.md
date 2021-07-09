@@ -41,10 +41,12 @@ endif
 
 ### 環境 (2021/7/9, spring_load 現在の設定)
 
+```markdown
 Neovim + Neovim-dot-app
 
 Intel Mac (MacOS big sur)
 
-zinbeijett/mini_test_runner.rb
+zinbeijett/mini_test_runner.rb (開いたソース)
+```
 
 ![ddc.vim_moving](https://github.com/takkii/ddc_spring_load/blob/main/image/spring_load.gif)
